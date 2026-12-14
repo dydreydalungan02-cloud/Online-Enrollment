@@ -41,6 +41,7 @@ Features
 
 ## Project Structure
 
+```text
 Online-Enrollment/
 ├── Admin/          # Administrator portal
 ├── assets/         # Images, videos, and other resources
