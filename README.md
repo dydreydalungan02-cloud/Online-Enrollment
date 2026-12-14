@@ -54,6 +54,7 @@ Online-Enrollment/
 ├── index.php       # Main login page
 ├── style.css       # Main stylesheet
 └── README.md       # Project documentation
+```
 
 ## Installation and Setup
 
