@@ -1,0 +1,432 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --shell-navy: #10284B;
+    --shell-deep-navy: #091B34;
+    --shell-gold: #D7AD55;
+    --shell-gold-light: #EBCB83;
+    --shell-white: #FFFFFF;
+    --shell-text: #26364A;
+    --shell-muted: #778397;
+}
+
+/* =========================================
+   SHARED HEADER
+========================================= */
+
+.student-shell-header {
+    width: 100%;
+    min-height: 94px;
+    background: var(--shell-white);
+    border-bottom: 1px solid #E8EBEF;
+    position: relative;
+    z-index: 1000;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.student-shell-header-inner {
+    width: min(1440px, 88%);
+    min-height: 94px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+/* BRAND */
+
+.student-shell-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.student-shell-brand img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.student-shell-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.student-shell-brand-text strong {
+    color: var(--shell-navy);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    letter-spacing: 1.3px;
+}
+
+.student-shell-brand-text small {
+    color: #A77C2C;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+/* DESKTOP NAVIGATION */
+
+.student-shell-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.student-shell-navigation a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 42px;
+    padding: 0 17px;
+
+    color: var(--shell-text);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    border-radius: 5px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.student-shell-navigation a:hover,
+.student-shell-navigation a.active {
+    background: #F1F3F6;
+    color: var(--shell-navy);
+}
+
+.student-shell-navigation a.active {
+    box-shadow: inset 0 -3px 0 var(--shell-gold);
+}
+
+.student-shell-navigation .student-shell-logout {
+    color: #8C3B3B;
+}
+
+.student-shell-navigation .student-shell-logout:hover {
+    background: #F9EEEE;
+    color: #8C3B3B;
+}
+
+/* STUDENT ACCOUNT */
+
+.student-shell-account {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.student-shell-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--shell-navy);
+    color: var(--shell-gold-light);
+
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.student-shell-account-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.student-shell-account-info strong {
+    color: var(--shell-navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.student-shell-account-info small {
+    color: var(--shell-muted);
+    font-size: 10px;
+}
+
+/* MOBILE MENU BUTTON */
+
+.student-shell-toggle {
+    display: none;
+    width: 43px;
+    height: 43px;
+    padding: 10px;
+
+    background: transparent;
+    border: 1px solid #DCE1E8;
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.student-shell-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    margin: 5px 0;
+
+    background: var(--shell-navy);
+    transition: 0.2s ease;
+}
+
+.student-shell-toggle.is-active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.student-shell-toggle.is-active span:nth-child(2) {
+    opacity: 0;
+}
+
+.student-shell-toggle.is-active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* =========================================
+   SHARED FOOTER
+========================================= */
+
+.student-shell-footer {
+    width: 100%;
+    background: var(--shell-deep-navy);
+    color: var(--shell-white);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.student-shell-footer-inner {
+    width: min(1180px, 88%);
+    min-height: 115px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.student-shell-footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.student-shell-footer-brand img {
+    width: 44px;
+    height: 44px;
+    padding: 5px;
+    border-radius: 50%;
+    background: var(--shell-white);
+    object-fit: contain;
+}
+
+.student-shell-footer-brand span {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.student-shell-footer-brand strong {
+    color: var(--shell-white);
+    font-family: Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.student-shell-footer-brand small {
+    color: var(--shell-gold-light);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.student-shell-footer-navigation {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.student-shell-footer-navigation a {
+    color: #D6DDE7;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.student-shell-footer-navigation a:hover {
+    color: var(--shell-gold-light);
+}
+
+.student-shell-copyright {
+    color: #AEB9C8;
+    font-size: 10px;
+    text-align: right;
+    line-height: 1.6;
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .student-shell-header-inner {
+        width: 92%;
+        gap: 15px;
+    }
+
+    .student-shell-navigation a {
+        padding: 0 11px;
+        font-size: 12px;
+    }
+
+    .student-shell-account-info {
+        display: none;
+    }
+
+    .student-shell-footer-inner {
+        width: 92%;
+        gap: 18px;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    .student-shell-header {
+        min-height: 76px;
+    }
+
+    .student-shell-header-inner {
+        width: 90%;
+        min-height: 76px;
+        justify-content: space-between;
+        position: relative;
+    }
+
+    .student-shell-brand {
+        gap: 10px;
+    }
+
+    .student-shell-brand img {
+        width: 46px;
+        height: 46px;
+    }
+
+    .student-shell-brand-text strong {
+        font-size: 16px;
+    }
+
+    .student-shell-brand-text small {
+        font-size: 8px;
+        letter-spacing: 2.5px;
+    }
+
+    .student-shell-account {
+        display: none;
+    }
+
+    .student-shell-toggle {
+        display: block;
+        order: 2;
+    }
+
+    /* MOBILE VERTICAL NAVIGATION */
+
+    .student-shell-navigation {
+        display: none;
+
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0%;
+
+        width: auto;
+        padding: 13px 5% 18px;
+
+        background: var(--shell-white);
+        border-top: 1px solid #E8EBEF;
+        border-bottom: 1px solid #DCE1E8;
+
+        box-shadow: 0 12px 22px rgba(9, 27, 52, 0.12);
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+
+    .student-shell-navigation.is-open {
+        display: flex;
+    }
+
+    .student-shell-navigation a {
+        width: 100%;
+        min-height: 45px;
+        justify-content: flex-start;
+        padding: 0 15px;
+        font-size: 13px;
+    }
+
+    .student-shell-navigation a.active {
+        box-shadow: inset 3px 0 0 var(--shell-gold);
+    }
+
+    /* MOBILE FOOTER */
+
+    .student-shell-footer-inner {
+        min-height: auto;
+        padding: 28px 0;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 19px;
+    }
+
+    .student-shell-footer-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px 22px;
+    }
+
+    .student-shell-copyright {
+        text-align: center;
+        margin: 0;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .student-shell-brand-text strong {
+        font-size: 14px;
+    }
+
+    .student-shell-brand img {
+        width: 42px;
+        height: 42px;
+    }
+
+}
+@media print {
+    .student-shell-header,
+    .student-shell-footer {
+        display: none !important;
+    }
+}

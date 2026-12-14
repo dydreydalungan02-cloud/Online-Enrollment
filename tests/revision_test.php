@@ -1,0 +1,3 @@
+<?php
+require __DIR__.'/../shared/academic.php';
+$tests=[validname('Juan Dela Cruz'),validname("Anne-Marie O’Neil"),validname('Peña'),validname('J.'),!validname('123'),!validname('Juan@'),validname('',true),validmobile('09123456789'),validmobile('+63 912 345 6789'),mobilefmt('639123456789')==='09123456789',!validmobile('12345678901'),knowncourse('Bachelor of Secondary Education'),!knowncourse('unknown'),classificationlabel('REGULAR')==='Regular',coursefull('BSCS')==='BACHELOR OF SCIENCE IN COMPUTER SCIENCE'];foreach($tests as $i=>$ok)echo ($ok?'PASS':'FAIL').' '.($i+1).PHP_EOL;exit(in_array(false,$tests,true)?1:0);

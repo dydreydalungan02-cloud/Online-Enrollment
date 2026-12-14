@@ -1,0 +1,34 @@
+# Local database connections
+conn.php
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database exports and backups. Keep reviewed migrations.
+*.sql
+!/migrations/001_enrollment.sql
+!/migrations/002_assessment.sql
+*.db
+*.sqlite*
+*.bak
+*.zip
+*.gz
+*.log
+uploads/
+backups/
+
+# Local account utilities and working notes
+/test_admin_login.php.php
+/test_password.php
+/Admin/addnewsched.txt
+/IMPLEMENTATION.md
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

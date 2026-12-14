@@ -1,0 +1,35 @@
+/* Student portal: scoped styles, no registrar changes */
+.student-ui { --ui-navy:#10284B; --ui-gold:#D7AD55; --ui-border:#DCE3ED; --ui-muted:#52647A; margin:0; background:#F3F6FB; color:var(--ui-navy); font-family:Arial,Helvetica,sans-serif; min-height:100vh; }
+.student-ui *, .student-ui *::before,.student-ui *::after {box-sizing:border-box}
+.modern-student {display:flex;flex-direction:column;line-height:1.55}
+.student-content {width:min(1200px,100%);margin:0 auto;padding:32px 24px 48px;flex:1}
+.student-page-heading {margin-bottom:24px}
+.student-page-heading span {font-size:11px;letter-spacing:2px;font-weight:700;color:#806020}
+.student-page-heading h1 {font-size:clamp(25px,4vw,36px);margin:6px 0;color:var(--ui-navy)}
+.modern-student h2 {font-size:21px;margin:0 0 12px}
+.modern-student .hero {background:var(--ui-navy);color:white;padding:32px;border-radius:14px;border-bottom:4px solid var(--ui-gold)}
+.modern-student .hero h2 {font-size:27px}.modern-student .hero p{margin:0;color:#E2EAF6}
+.modern-student .card {background:white;border:1px solid var(--ui-border);border-radius:12px;padding:24px;margin:20px 0;box-shadow:0 4px 16px #10284b08;overflow-x:auto}
+.modern-student .dashboard-grid,.modern-student dl {display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}
+.modern-student .dashboard-grid .card {margin:0;border-top:3px solid var(--ui-gold)}
+.modern-student dt {color:var(--ui-muted);font-size:13px;font-weight:600}.modern-student dd{margin:6px 0 0;font-weight:700;overflow-wrap:anywhere}.modern-student .metric{font-size:26px;font-weight:700;margin:8px 0 0}
+.student-ui .button,.modern-student main button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 18px;border:1px solid var(--ui-navy);border-radius:8px;background:var(--ui-navy);color:white;text-decoration:none;font:600 14px Arial,sans-serif;cursor:pointer;margin:4px 5px 4px 0;transition:background .15s}
+.student-ui .button.secondary {background:white;color:var(--ui-navy)}
+.student-ui .button:hover,.modern-student main button:hover {background:#24436B;color:white}
+.student-ui :focus-visible {outline:3px solid var(--ui-gold);outline-offset:3px}
+.modern-student .filters {display:flex;flex-wrap:wrap;align-items:end;gap:16px}
+.modern-student label {display:block;font-size:14px;font-weight:600}
+.modern-student input:not([type=checkbox]):not([type=hidden]),.modern-student select {display:block;width:100%;min-height:44px;padding:10px 12px;margin-top:6px;border:1px solid #B8C6D6;border-radius:8px;background:white;color:var(--ui-navy);font:inherit}
+.modern-student table {width:100%;border-collapse:collapse;font-size:14px;min-width:480px}
+.modern-student th {background:var(--ui-navy);color:white;text-align:left;font-weight:600}
+.modern-student th,.modern-student td {padding:13px 12px;border-bottom:1px solid var(--ui-border)}
+.modern-student tr:nth-child(even) td {background:#F8FAFD}
+.modern-student input[type=checkbox] {width:19px;height:19px;accent-color:var(--ui-navy)}
+.modern-student .notice {background:white;border-left:4px solid var(--ui-gold);padding:16px;border-radius:6px}
+.student-ui .student-shell-header {border-bottom:3px solid var(--ui-gold)}
+.student-ui .student-shell-navigation a {padding-inline:10px}
+.student-ui .student-shell-header-inner {width:min(1440px,94%);gap:16px}
+.student-ui .student-shell-footer {margin-top:auto}
+.student-ui .change-password-button {display:inline-flex;align-items:center;gap:10px;text-decoration:none;background:var(--ui-navy);color:white;border-radius:8px;padding:12px 18px}
+@media(max-width:600px){.student-content{padding:20px 14px 32px}.modern-student .card,.modern-student .hero{padding:18px}.modern-student .filters label{width:100%}.modern-student .button{max-width:100%;white-space:normal}.modern-student dl{grid-template-columns:1fr 1fr}}
+@media print{.student-ui .student-shell-header,.student-ui .student-shell-footer,.modern-student .button,.modern-student button,.modern-student .no-print{display:none!important}.modern-student{background:white;color:black;display:block}.student-content{width:100%;padding:0}.modern-student .card{box-shadow:none;overflow:visible;break-inside:auto}.modern-student table{min-width:0;font-size:10pt}.modern-student tr{break-inside:avoid}.modern-student th{background:white;color:black}}

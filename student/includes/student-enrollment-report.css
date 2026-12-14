@@ -1,0 +1,379 @@
+
+/* ==================================================
+   NUMBERONE UNIVERSITY
+   STUDENT SUBJECT ENROLLMENT REPORT
+================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #F3F6FB;
+    color: #26364A;
+    font-family: 'DM Sans', Arial, sans-serif;
+}
+
+/* ==================================================
+   REPORT CONTAINER
+================================================== */
+
+.print-page {
+    width: min(1200px, 94%);
+    margin: 35px auto;
+    padding: 45px;
+    background: #FFFFFF;
+    border: 1px solid #E1E7F0;
+}
+
+/* ==================================================
+   REPORT HEADING
+================================================== */
+
+.report-heading {
+    margin: 35px 0 25px;
+    text-align: center;
+}
+
+.report-heading h2 {
+    margin: 0;
+    color: #10284B;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+}
+
+.report-heading p {
+    margin-top: 9px;
+    color: #64748B;
+    font-size: 13px;
+}
+
+/* ==================================================
+   REPORT SUMMARY
+================================================== */
+
+.report-summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding: 16px 20px;
+    background: #F3F6FB;
+    border-left: 4px solid #D7AD55;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.summary-label {
+    color: #64748B;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.summary-value {
+    color: #10284B;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ==================================================
+   STUDENT INFORMATION
+================================================== */
+
+.student-report-section {
+    margin-top: 30px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+.student-report-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 16px;
+    background: #10284B;
+    color: #FFFFFF;
+}
+
+.student-report-heading h3 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.student-report-heading span {
+    color: #E8C778;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.student-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #DCE3ED;
+    border-top: none;
+}
+
+.student-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.student-detail label {
+    color: #64748B;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.student-detail strong {
+    color: #26364A;
+    font-size: 12px;
+}
+
+/* ==================================================
+   SUBJECT TABLE
+================================================== */
+
+.subject-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.subject-table th {
+    padding: 11px 8px;
+    background: #EAF0F7;
+    color: #10284B;
+    border: 1px solid #DCE3ED;
+    font-size: 10px;
+    text-align: center;
+}
+
+.subject-table td {
+    padding: 11px 8px;
+    border: 1px solid #DCE3ED;
+    color: #26364A;
+    font-size: 11px;
+    text-align: center;
+}
+
+.subject-table tbody tr:nth-child(even) {
+    background: #F8FAFD;
+}
+
+.no-subjects {
+    padding: 18px !important;
+    color: #64748B !important;
+    font-style: italic;
+}
+
+.student-total {
+    padding: 12px 15px;
+    background: #F3F6FB;
+    border: 1px solid #DCE3ED;
+    border-top: none;
+    text-align: right;
+    font-size: 12px;
+}
+
+.student-total strong {
+    color: #10284B;
+}
+
+/* ==================================================
+   REPORT FOOTER
+================================================== */
+
+.report-footer {
+    margin-top: 40px;
+    padding-top: 18px;
+    border-top: 2px solid #D7AD55;
+    color: #64748B;
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* ==================================================
+   PRINT BUTTON
+================================================== */
+
+.print-actions {
+    display: flex;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+.print-button {
+    padding: 12px 28px;
+    background: #10284B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.print-button:hover {
+    background: #1B3D69;
+}
+
+/* ==================================================
+   RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 700px) {
+
+    .print-page {
+        width: 96%;
+        margin: 15px auto;
+        padding: 20px 12px;
+    }
+
+    .student-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .subject-table th,
+    .subject-table td {
+        padding: 7px 4px;
+        font-size: 9px;
+    }
+
+    .report-summary {
+        flex-wrap: wrap;
+    }
+
+    .summary-item {
+        flex: 1 1 40%;
+    }
+
+    .student-report-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* ==================================================
+   PRINT LAYOUT
+================================================== */
+
+@media print {
+
+    @page {
+        size: landscape;
+        margin: 12mm;
+    }
+
+    body {
+        padding: 0;
+        background: #FFFFFF;
+    }
+
+    .student-shell-header,
+    .student-shell-footer,
+    .print-actions {
+        display: none !important;
+    }
+
+    .print-page {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: none;
+    }
+
+    .student-report-section {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    .student-report-heading,
+    .subject-table th {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .report-footer {
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+}
+
+/* ==================================================
+   UNIVERSITY PRINT HEADER
+================================================== */
+
+.university-print-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 15px 0 22px;
+    border-bottom: 2px solid #D7AD55;
+}
+
+.university-print-logo {
+    width: 65px;
+    height: 65px;
+    max-width: 65px;
+    max-height: 65px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.university-print-identity {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.university-print-name {
+    margin: 0;
+    color: #10284B;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.university-print-subtitle {
+    margin-top: 2px;
+    color: #10284B;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 6px;
+}
+
+.university-print-tagline {
+    margin-top: 8px;
+    color: #A77C2B;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* PRINT HEADER */
+@media print {
+    .university-print-header {
+        break-inside: avoid;
+    }
+
+    .university-print-logo {
+        width: 65px !important;
+        height: 65px !important;
+    }
+}

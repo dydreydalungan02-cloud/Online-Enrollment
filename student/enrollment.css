@@ -1,0 +1,1144 @@
+
+/* =========================================
+   NUMBERONE UNIVERSITY
+   STUDENT ENROLLMENT PAGE
+========================================= */
+
+:root {
+    --navy: #10284B;
+    --dark-navy: #0A1C35;
+    --gold: #D7AD55;
+    --gold-dark: #B58A37;
+    --background: #F3F6FB;
+    --white: #FFFFFF;
+    --text: #26364A;
+    --muted: #718096;
+    --border: #E2E8F0;
+    --success: #287A55;
+    --danger: #A83232;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.enrollment-page {
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.enrollment-header {
+    min-height: 86px;
+    background: var(--white);
+    border-bottom: 3px solid var(--gold);
+    padding: 14px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.university-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.university-logo {
+    width: 53px;
+    height: 53px;
+    object-fit: contain;
+}
+
+.university-brand-text h1 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    letter-spacing: 1.1px;
+}
+
+.university-brand-text span {
+    display: block;
+    margin-top: 5px;
+    color: var(--gold-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.header-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.profile-avatar {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.profile-details strong {
+    display: block;
+    color: var(--navy);
+    font-size: 13px;
+}
+
+.profile-details span {
+    display: block;
+    margin-top: 4px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* MAIN CONTENT */
+
+.enrollment-main {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 42px 30px;
+}
+
+.page-heading {
+    margin-bottom: 28px;
+}
+
+.eyebrow,
+.section-label {
+    display: block;
+    color: var(--gold-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.page-heading h2 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: normal;
+}
+
+.page-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 9px;
+}
+
+/* STUDENT INFORMATION */
+
+.student-information {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(16, 40, 75, 0.035);
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h3 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.student-details-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.detail-item {
+    padding: 14px;
+    background: #F7F9FC;
+    border: 1px solid #EDF1F6;
+    border-radius: 6px;
+    min-width: 0;
+}
+
+.detail-item span {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.detail-item strong {
+    display: block;
+    color: var(--navy);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* ENROLLMENT CARD */
+
+.enrollment-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 28px;
+    box-shadow: 0 4px 15px rgba(16, 40, 75, 0.035);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--gold-dark);
+    box-shadow: 0 0 0 3px rgba(215, 173, 85, 0.13);
+}
+
+/* SUBJECT LIST */
+
+.subject-section {
+    border-top: 1px solid var(--border);
+    padding-top: 25px;
+}
+
+.subject-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.subject-heading h4 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.subject-heading p {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.selected-count {
+    min-width: 75px;
+    padding: 9px 13px;
+    background: #F8F4EA;
+    border: 1px solid #EDE1C5;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.selected-count span {
+    display: block;
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.selected-count small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 2px;
+}
+
+.subject-list {
+    display: grid;
+    gap: 12px;
+}
+
+.subject-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--white);
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+
+.subject-item:hover {
+    border-color: #D8BD82;
+    background: #FFFEFB;
+}
+
+.subject-item:has(.subject-checkbox:checked) {
+    border-color: var(--gold-dark);
+    background: #FFFCF5;
+    box-shadow: 0 0 0 2px rgba(215, 173, 85, 0.10);
+}
+
+.subject-checkbox {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.custom-checkbox {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    border: 1.5px solid #B8C2D0;
+    border-radius: 4px;
+    margin-top: 2px;
+    position: relative;
+    background: var(--white);
+}
+
+.subject-checkbox:checked + .custom-checkbox {
+    background: var(--navy);
+    border-color: var(--navy);
+}
+
+.subject-checkbox:checked + .custom-checkbox::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 5px;
+    height: 10px;
+    border: solid var(--white);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.subject-checkbox:focus-visible + .custom-checkbox {
+    outline: 3px solid rgba(215, 173, 85, 0.35);
+    outline-offset: 3px;
+}
+
+.subject-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.subject-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.subject-code {
+    color: var(--gold-dark);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.subject-units {
+    color: var(--muted);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.subject-information h5 {
+    color: var(--navy);
+    font-size: 14px;
+    margin-top: 7px;
+}
+
+.subject-description {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.subject-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-top: 13px;
+}
+
+.subject-meta span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.subject-meta strong {
+    color: var(--text);
+}
+
+.subject-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.subject-tags span {
+    padding: 4px 8px;
+    border-radius: 3px;
+    background: #EEF2F7;
+    color: var(--navy);
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* EMPTY SUBJECTS */
+
+.empty-subjects {
+    padding: 45px 20px;
+    text-align: center;
+    background: #F8FAFD;
+    border: 1px dashed #CBD5E1;
+    border-radius: 7px;
+}
+
+.empty-icon {
+    color: var(--gold-dark);
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.empty-subjects h4 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+.empty-subjects p {
+    max-width: 420px;
+    margin: 9px auto 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* FORM ACTIONS */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid var(--border);
+    margin-top: 28px;
+    padding-top: 22px;
+}
+
+.cancel-button,
+.submit-button {
+    min-height: 43px;
+    padding: 0 19px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.cancel-button {
+    border: 1px solid var(--border);
+    color: var(--text);
+    background: var(--white);
+}
+
+.cancel-button:hover {
+    background: #F3F6FA;
+}
+
+.submit-button {
+    border: 1px solid var(--navy);
+    background: var(--navy);
+    color: var(--white);
+}
+
+.submit-button:hover {
+    background: var(--dark-navy);
+    transform: translateY(-1px);
+}
+
+.submit-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* FOOTER */
+
+.enrollment-footer {
+    padding: 28px 0 5px;
+    text-align: center;
+}
+
+.enrollment-footer p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .student-details-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .enrollment-header {
+        padding: 13px 5%;
+    }
+
+    .university-logo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .university-brand-text h1 {
+        font-size: 14px;
+    }
+
+    .university-brand-text span {
+        font-size: 8px;
+        letter-spacing: 1.8px;
+    }
+
+    .profile-details {
+        display: none;
+    }
+
+    .enrollment-main {
+        padding: 28px 16px;
+    }
+
+    .page-heading h2 {
+        font-size: 28px;
+    }
+
+    .student-information,
+    .enrollment-card {
+        padding: 20px 16px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .subject-item {
+        padding: 14px 11px;
+        gap: 10px;
+    }
+
+    .subject-meta {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .cancel-button,
+    .submit-button {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .student-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .university-brand {
+        gap: 8px;
+    }
+
+    .university-brand-text h1 {
+        font-size: 12px;
+    }
+
+    .subject-heading h4 {
+        font-size: 17px;
+    }
+
+}
+/* BACK BUTTON */
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.back-button span {
+    font-size: 19px;
+    line-height: 1;
+}
+
+.back-button:hover {
+    color: var(--gold-dark);
+}
+
+/* =========================================
+   ENROLLMENT ASSESSMENT PAGE
+========================================= */
+
+.assessment-content {
+    max-width: 1180px;
+}
+
+.assessment-heading-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.heading-side {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    border-left: 2px solid var(--gold);
+}
+
+.heading-number {
+    color: var(--gold-dark);
+    font-family: Georgia, serif;
+    font-size: 42px;
+}
+
+.heading-side-text {
+    color: var(--navy);
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1.7;
+    letter-spacing: 1px;
+}
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-button span {
+    font-size: 19px;
+}
+
+.back-button:hover {
+    color: var(--gold-dark);
+}
+
+/* EXISTING ENROLLMENT ALERT */
+
+.alert-box {
+    padding: 15px 18px;
+    margin-bottom: 22px;
+    border: 1px solid #E8C7C7;
+    border-left: 4px solid var(--danger);
+    border-radius: 5px;
+    background: #FFF6F6;
+    color: #842D2D;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* ASSESSMENT DOCUMENT */
+
+.assessment-document {
+    padding: 38px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy);
+    border-radius: 7px;
+    box-shadow: 0 5px 20px rgba(16, 40, 75, 0.05);
+}
+
+.document-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 23px;
+    border-bottom: 1px solid var(--border);
+}
+
+.document-brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.document-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.document-brand h2 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 16px;
+    letter-spacing: 0.7px;
+}
+
+.document-brand p {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.document-label {
+    text-align: right;
+}
+
+.document-label span {
+    display: block;
+    color: var(--gold-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.document-label strong {
+    color: var(--navy);
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.document-title {
+    padding: 28px 0 23px;
+    text-align: center;
+}
+
+.document-title p {
+    color: var(--gold-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.document-title h2 {
+    margin-top: 8px;
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.document-title span {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* ACADEMIC PERIOD */
+
+.assessment-period {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 32px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: #F8FAFD;
+}
+
+.assessment-period > div {
+    padding: 15px 18px;
+    border-right: 1px solid var(--border);
+}
+
+.assessment-period > div:last-child {
+    border-right: none;
+}
+
+.assessment-period small,
+.student-information-grid small {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.assessment-period strong {
+    color: var(--navy);
+    font-size: 13px;
+}
+
+.assessment-period .pending-status {
+    color: var(--gold-dark);
+}
+
+/* DOCUMENT SECTION HEADINGS */
+
+.document-section-title {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 30px 0 15px;
+    padding-bottom: 11px;
+    border-bottom: 1px solid var(--border);
+}
+
+.document-section-title span {
+    color: var(--gold-dark);
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+.document-section-title h3 {
+    color: var(--navy);
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+}
+
+/* STUDENT INFORMATION */
+
+.student-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 5px 0;
+}
+
+.student-information-grid > div {
+    min-width: 0;
+}
+
+.student-information-grid strong {
+    color: var(--text);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* SUBJECT TABLE */
+
+.assessment-table-wrapper,
+.fee-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.assessment-table,
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.assessment-table {
+    min-width: 750px;
+}
+
+.assessment-table th {
+    padding: 12px 10px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.assessment-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.assessment-table td strong {
+    color: var(--navy);
+}
+
+.assessment-table tbody tr:nth-child(even) {
+    background: #F8FAFD;
+}
+
+.assessment-table tfoot td {
+    background: #F0F3F8;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+/* FEE TABLE */
+
+.fee-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    font-size: 12px;
+}
+
+.fee-table td:last-child {
+    text-align: right;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.fee-table tfoot td {
+    padding: 16px 15px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.fee-table tfoot td:last-child {
+    color: var(--gold);
+}
+
+/* DOCUMENT REMINDER */
+
+.document-note {
+    margin-top: 28px;
+    padding: 16px 18px;
+    border-left: 3px solid var(--gold);
+    background: #FBF8F0;
+}
+
+.document-note strong {
+    color: var(--navy);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.document-note p {
+    margin-top: 7px;
+    color: #657184;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* ASSESSMENT ACTIONS */
+
+.assessment-actions {
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.right-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.submit-enrollment-form {
+    margin: 0;
+}
+
+.print-button {
+    min-height: 43px;
+    padding: 0 17px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.print-button:hover {
+    background: #F3F6FA;
+}
+
+@media (max-width: 700px) {
+
+    .assessment-document {
+        padding: 23px 16px;
+    }
+
+    .document-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .document-label {
+        text-align: left;
+    }
+
+    .assessment-heading-row {
+        align-items: flex-start;
+    }
+
+    .heading-side {
+        padding: 8px;
+    }
+
+    .heading-number {
+        font-size: 30px;
+    }
+
+    .assessment-period {
+        grid-template-columns: 1fr;
+    }
+
+    .assessment-period > div {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .assessment-period > div:last-child {
+        border-bottom: none;
+    }
+
+    .assessment-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .right-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .right-actions > *,
+    .submit-enrollment-form,
+    .submit-enrollment-form button {
+        width: 100%;
+    }
+
+    .student-information-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+}
+
+@media print {
+
+    body {
+        background: #FFFFFF;
+    }
+
+    .enrollment-header,
+    .back-button,
+    .page-heading,
+    .form-actions,
+    .enrollment-footer {
+        display: none !important;
+    }
+
+    .enrollment-main {
+        max-width: none;
+        padding: 0;
+    }
+
+    .assessment-document {
+        padding: 15px;
+        border: none;
+        box-shadow: none;
+    }
+
+    .assessment-table-wrapper,
+    .fee-table-wrapper {
+        overflow: visible;
+    }
+
+    .assessment-table {
+        min-width: 0;
+    }
+
+    .assessment-table th,
+    .fee-table tfoot td {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .document-note {
+        break-inside: avoid;
+    }
+
+    .assessment-document {
+        break-inside: avoid;
+    }
+
+}
